@@ -14,7 +14,6 @@
     "mastra": "^0.4.2",
     "playwright": "1.52.0-alpha-2025-03-21",
     "pnpm": "^10.6.4",
-    "tsup": "^8.0.2",
     "vitest": "^3.0.8",
     "zod": "^3.24.2",
     "zod-to-json-schema": "^3.23.5"
@@ -29,6 +28,7 @@
     "dotenv": "^16.4.7",
     "dotenv-cli": "^8.0.0",
     "shx": "^0.3.4",
+    "tsup": "^8.5.1",
     "tsx": "^4.19.3",
     "typescript": "^5.8.2"
   },
@@ -37,8 +37,10 @@
   ],
   "homepage": "https://withseismic.com",
   "license": "MIT",
-  "name": "mcp",
-  "private": true,
+  "name": "@iflow-mcp/withseismic-mcp",
+  "bin": {
+    "withseismic-mcp": "dist/stdio.js"
+  },
   "scripts": {
     "build": "tsup",
     "clean": "shx rm -rf dist .mastra",
